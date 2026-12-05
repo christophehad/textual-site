@@ -28,14 +28,22 @@ body {
 main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
 header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
 .mark {
-  width: 48px; height: 48px; border-radius: 12px; background: #fff;
+  width: 48px; height: 48px; border-radius: 11px; background: #ffffff;
   box-shadow: 0 2px 8px rgba(0,0,0,.14); position: relative; flex: none;
+  --ink: #1c1c1e; --gray: #c7c7cc; --blue: #007aff;
 }
-.mark i { position: absolute; left: 10px; height: 3px; border-radius: 2px; }
-.mark i:nth-child(1) { top: 15px; width: 28px; background: #1c1c1c; }
-.mark i:nth-child(2) { top: 22px; width: 23px; background: #c7c7c7; }
-.mark i:nth-child(3) { top: 29px; width: 15px; background: #c7c7c7; }
-.mark i:nth-child(4) { top: 26px; left: 27px; width: 2px; height: 10px; background: #0066cc; }
+/* The app icon's proportions, from its 1024-point grid. */
+.mark i { position: absolute; left: 9.94px; height: 3px; border-radius: 1.5px; }
+.mark i:nth-child(1) { top: 14.06px; width: 28.13px; background: var(--ink); }
+.mark i:nth-child(2) { top: 20.63px; width: 22.5px; background: var(--gray); }
+.mark i:nth-child(3) { top: 27.19px; width: 14.06px; background: var(--gray); }
+.mark i:nth-child(4) { top: 25.41px; left: 25.69px; width: 1.88px; height: 6.56px; border-radius: 0.94px; background: var(--blue); }
+@media (prefers-color-scheme: dark) {
+  .mark {
+    background: #1c1c1e; box-shadow: 0 2px 8px rgba(0,0,0,.4), inset 0 0 0 0.5px rgba(255,255,255,.12);
+    --ink: #f2f2f7; --gray: #636366; --blue: #0a84ff;
+  }
+}
 h1 { font-size: 34px; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
 .tagline { color: var(--muted); margin: 0 0 32px; }
 h2 { font-size: 22px; margin: 40px 0 10px; }
